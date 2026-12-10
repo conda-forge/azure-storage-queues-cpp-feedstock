@@ -1,5 +1,7 @@
+DOCKER_PLATFORM:
+- linux/amd64
 azure_core_cpp:
-- 1.16.4
+- 1.16.5
 azure_storage_common_cpp:
 - 12.15.0
 c_stdlib:
